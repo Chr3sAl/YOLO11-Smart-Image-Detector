@@ -19,3 +19,6 @@ A desktop application built with Python and YOLO (Ultralytics) for object detect
 
 ```bash
 pip install -r requirements.txt
+
+## RUN THIS FILE
+python gui_app.py
