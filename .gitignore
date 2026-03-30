@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+runs/
+output/
+*.pt
+*.jpg
+*.png
+*.jpeg
+.env
